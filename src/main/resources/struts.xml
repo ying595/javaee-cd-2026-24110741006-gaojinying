@@ -66,5 +66,35 @@
         <action name="schedule" class="com.demo.action.ScheduleAction" method="index">
             <result name="success">/WEB-INF/views/schedule.jsp</result>
         </action>
+
+        <!-- ============ 实验一：HelloWorld / 登录 / 注册 ============ -->
+        <action name="hello" class="com.demo.action.HelloAction">
+            <result name="success">/hello.jsp</result>
+        </action>
+        <action name="login" class="com.demo.action.LoginAction1">
+            <result name="success">/welcome.jsp</result>
+            <result name="error">/login.jsp</result>
+        </action>
+        <action name="login2" class="com.demo.action.LoginAction2">
+            <result name="success">/welcome.jsp</result>
+            <result name="error">/login.jsp</result>
+        </action>
+        <action name="register" class="com.demo.action.RegisterAction">
+            <result name="success">/login.jsp</result>
+            <result name="error">/register.jsp</result>
+        </action>
+        <action name="logout" class="com.demo.action.LogoutAction">
+            <result name="success" type="redirect">/login.jsp</result>
+        </action>
+
+        <!-- ============ 实验三：JSTL 分类统计 ============ -->
+        <action name="category-stats" class="com.demo.action.CategoryStatsAction">
+            <result name="success">/WEB-INF/views/category-stats.jsp</result>
+        </action>
+
+        <!-- ============ 实验七：健康检查 ============ -->
+        <action name="health" class="com.demo.action.HealthAction">
+            <result name="success">/WEB-INF/views/health.jsp</result>
+        </action>
     </package>
 </struts>

@@ -16,7 +16,8 @@
             <a href="${pageContext.request.contextPath}/equipment-list.action">器材台账</a>
             <a href="${pageContext.request.contextPath}/rental-list.action">租赁订单</a>
             <a href="${pageContext.request.contextPath}/schedule.action">档期排期</a>
-            <a class="nav-cta" href="${pageContext.request.contextPath}/rental-form.action">快速下单</a>
+            <a href="${pageContext.request.contextPath}/category-stats.action">分类统计</a>
+            <a class="nav-cta" href="${pageContext.request.contextPath}/logout.action">注销退出</a>
         </nav>
     </div>
 </header>
