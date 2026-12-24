@@ -37,3 +37,10 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### 本地 IDE / 插件配置与本地环境（含本地绝对路径，禁止入库）###
+.idea/
+.proxyai/
+.smarttomcat/
+config/application.properties
+*.log
