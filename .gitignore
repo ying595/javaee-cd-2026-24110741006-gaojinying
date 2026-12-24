@@ -38,9 +38,7 @@ build/
 ### Mac OS ###
 .DS_Store
 
-### 本地 IDE / 插件配置与本地环境（含本地绝对路径，禁止入库）###
-.idea/
-.proxyai/
-.smarttomcat/
+### 本地环境与实验报告（按提交要求排除）###
+src/JavaEE实验报告-高瑾莹-24110741006/
 config/application.properties
 *.log
