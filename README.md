@@ -1,7 +1,7 @@
 # 星拍 · 短视频拍摄设备租赁与排期系统（Struts2Demo）
 
 > 课程：《Java EE 及高级开发课程设计》　姓名：高瑾莹　学号：24110741006　班级：24软工1班
-> 仓库地址：https://github.com/ying595/javaee-cd-2026-24110741006-gaojinying
+> 仓库地址：https://github.com/ying595/javaee.git
 
 ## 1. 题目理解与业务背景
 
